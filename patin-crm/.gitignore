@@ -1,0 +1,16 @@
+# сборка Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# ключ подписи и пароли — только у владельца, не в репозитории
+android/keystore.properties
+*.jks
+*.keystore
+*.patin
+
+# снимки экрана из тестов
+tests/shots/

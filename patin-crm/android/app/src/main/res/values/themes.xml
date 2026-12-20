@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Patin" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/patin_bg</item>
+        <item name="colorPrimary">@color/patin_brass</item>
+        <item name="colorAccent">@color/patin_brass</item>
+    </style>
+</resources>
