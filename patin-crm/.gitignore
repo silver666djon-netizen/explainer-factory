@@ -14,3 +14,6 @@ android/keystore.properties
 
 # снимки экрана из тестов
 tests/shots/
+
+# собранная пробная версия
+dist/

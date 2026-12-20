@@ -1,7 +1,7 @@
 // Сквозная проверка веб-части Патинъ CRM в Chromium
 const { chromium } = require('playwright');
 const fs = require('fs');
-const URL = 'http://127.0.0.1:8765/index.html';
+const URL = process.env.PATIN_URL || 'http://127.0.0.1:8765/index.html'; // можно указать и собранный файл: file:///…/dist/patin-demo.html
 const SHOTS = require('path').join(__dirname, 'shots');
 fs.mkdirSync(SHOTS, { recursive: true });
 
